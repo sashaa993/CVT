@@ -233,13 +233,17 @@ img { max-width: 100%; }
     position: relative;
 }
 
-/* Скрываем стандартный чекбокс, но оставляем его доступным для кликов */
+/* Скрываем стандартный чекбокс на 100% */
 .custom-checkbox {
     position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
+    opacity: 0;          /* Делаем полностью прозрачным */
+    width: 0;            /* Обнуляем размеры */
+    height: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+    appearance: none;    /* Убираем системные стили браузера */
+    -webkit-appearance: none;
 }
 
 /* Стили для текста рядом с чекбоксом */
