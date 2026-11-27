@@ -1,183 +1,155 @@
+<!-- ФАЙЛ 3: verstka2.html -->
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Видеосервис — телеканалы и программа передач.">
-  <title>Телеканалы — Видеосервис</title>
-  <link rel="stylesheet" href="verstka2.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видеосервис — Телеканалы</title>
+    <link rel="stylesheet" href="verstka2.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="verstka1.html" aria-label="Видеосервис — главная">
-      <img src="img/sign.png" alt="" width="36" height="36">
-      <span>Видеосервис</span>
-    </a>
-    <form class="search-form" role="search">
-      <label class="visually-hidden" for="site-search">Поиск каналов и передач</label>
-      <input class="search-input" id="site-search" type="search" placeholder="Поиск..." autocomplete="off">
-      <button class="search-button" type="submit">Найти</button>
-    </form>
-    <button class="login-button" id="openModalBtn" type="button" aria-haspopup="dialog" aria-controls="loginModal">Войти</button>
-  </header>
-
-  <main class="page-container">
-    <nav class="tabs" aria-label="Разделы видеосервиса">
-      <a class="tab" href="index.html">Фильмы</a>
-      <a class="tab active" href="index.html" aria-current="page">Телеканалы</a>
-    </nav>
-    <h1 class="visually-hidden">Телеканалы</h1>
-    <p class="search-feedback" id="searchFeedback" role="status" aria-live="polite" hidden></p>
-
-    <section class="channels-container" aria-label="Телепрограмма">
-      <article class="channel-card searchable-item">
-        <div class="channel-logo-zone"><img class="channel-logo" src="img/logocan1.png" alt="Логотип Первого канала" loading="lazy"></div>
-        <div class="channel-content-zone">
-          <h2>Первый канал</h2>
-          <div class="program-grid">
-            <time datetime="13:00">13:00</time><p>Новости (с субтитрами)</p>
-            <time datetime="14:00">14:00</time><p>Давай поженимся</p>
-            <time datetime="15:00">15:00</time><p>Другие новости</p>
-          </div>
+    <header>
+        <img src="img/sign.png" alt="">
+        <h3 class="h">Видеосервис</h3>
+        <input class="in" type="text" placeholder="Поиск..." aria-label="Поиск по видеосервису">
+        <div class="line"></div>
+        <button class="but1">Найти</button>
+        <button class="but2" id="openModalBtn">Войти</button>
+    </header>
+    <main>
+        <div class="zag">
+            <h1 class="zag-item1"><a href="index.html">Фильмы</a></h1>
+            <h1 class="zag-item2">Телеканалы</h1>
         </div>
-      </article>
 
-      <article class="channel-card searchable-item">
-        <div class="channel-logo-zone"><img class="channel-logo" src="img/logocan2.png" alt="Логотип телеканала 2x2" loading="lazy"></div>
-        <div class="channel-content-zone">
-          <h2>2x2</h2>
-          <div class="program-grid">
-            <time datetime="13:00">13:00</time><p>МУЛЬТ ТВ. Сезон 4, 7 серия</p>
-            <time datetime="14:00">14:00</time><p>ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</p>
-            <time datetime="15:00">15:00</time><p>БУРДАШЕВ. Сезон 1, 20 серия</p>
-          </div>
+        <div class="channels-container">
+
+            <!-- Карточка 1 -->
+            <div class="channel-card">
+                <div class="channel-logo-zone">
+                    <img class="p1" src="img/logocan1.png" alt="Логотип Первого канала">
+                </div>
+                <div class="channel-content-zone">
+                    <h2>Первый канал</h2>
+                    <div class="program-grid">
+                        <p class="c67">13:00</p>
+                        <p class="c67">Новости (с субтитрами)</p>
+
+                        <p>14:00</p>
+                        <p>Давай поженимся</p>
+
+                        <p>15:00</p>
+                        <p>Другие новости</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="channel-card">
+                <div class="channel-logo-zone">
+                    <img class="p1" src="img/logocan2.png" alt="Логотип телеканала 2x2">
+                </div>
+                <div class="channel-content-zone">
+                    <h2>2x2</h2>
+                    <div class="program-grid">
+                        <p class="c67">13:00</p>
+                        <p class="c67">МУЛЬТ ТВ. Сезон 4, 7 серия</p>
+
+                        <p>14:00</p>
+                        <p>ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</p>
+
+                        <p>15:00</p>
+                        <p>БУРДАШЕВ. Сезон 1, 20 серия</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="channel-card">
+                <div class="channel-logo-zone">
+                    <img class="p1" src="img/logocan3.png" alt="Логотип РБК">
+                </div>
+                <div class="channel-content-zone">
+                    <h2>РБК</h2>
+                    <div class="program-grid">
+                        <p class="c67">13:00</p>
+                        <p class="c67">ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</p>
+
+                        <p>14:00</p>
+                        <p>ДЕНЬ. Главные темы</p>
+
+                        <p>15:00</p>
+                        <p>Главные новости</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="channel-card">
+                <div class="channel-logo-zone">
+                    <img class="p1 p4" src="img/logocan4.png" alt="Логотип AMEDIA PREMIUM">
+                </div>
+                <div class="channel-content-zone">
+                    <h2>AMEDIA PREMIUM</h2>
+                    <div class="program-grid">
+                        <p class="c67">13:00</p>
+                        <p class="c67">Клиент всегда мёртв</p>
+
+                        <p>14:00</p>
+                        <p>Голодные игры: Сойка-пересмешница. Часть I</p>
+
+                        <p>15:00</p>
+                        <p>Секс в большом городе</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
-      </article>
 
-      <article class="channel-card searchable-item">
-        <div class="channel-logo-zone"><img class="channel-logo" src="img/logocan3.png" alt="Логотип телеканала РБК" loading="lazy"></div>
-        <div class="channel-content-zone">
-          <h2>РБК</h2>
-          <div class="program-grid">
-            <time datetime="13:00">13:00</time><p>ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</p>
-            <time datetime="14:00">14:00</time><p>ДЕНЬ. Главные темы</p>
-            <time datetime="15:00">15:00</time><p>Главные новости</p>
-          </div>
+    </main>
+    <footer>
+        <img src="img/logo.png" alt="Логотип ЦВТ">
+        <div class="fot_p">
+            <p>426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+            <p>+7 (3412) 93-88-61, 43-29-29</p>
+            <p class="pf">htc-cs.ru</p>
         </div>
-      </article>
+    </footer>
 
-      <article class="channel-card searchable-item">
-        <div class="channel-logo-zone"><img class="channel-logo" src="img/logocan4.png" alt="Логотип телеканала AMEDIA PREMIUM" loading="lazy"></div>
-        <div class="channel-content-zone">
-          <h2>AMEDIA PREMIUM</h2>
-          <div class="program-grid">
-            <time datetime="13:00">13:00</time><p>Клиент всегда мёртв</p>
-            <time datetime="14:00">14:00</time><p>Голодные игры: Сойка-пересмешница. Часть I</p>
-            <time datetime="15:00">15:00</time><p>Секс в большом городе</p>
-          </div>
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModalBtn">&times;</span>
+            <h2>Вход</h2>
+            <form>
+                <input type="text" placeholder="Логин или email" aria-label="Логин или email" required>
+                <input type="password" placeholder="Пароль" aria-label="Пароль" required>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember" class="custom-checkbox">
+                    <label for="remember">Запомнить меня</label>
+                </div>
+                <button type="submit" class="but2">Войти</button>
+            </form>
         </div>
-      </article>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <img class="footer-logo" src="img/logo.png" alt="Логотип организации" loading="lazy">
-      <div class="footer-details">
-        <p>426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
-        <p>+7 (3412) 93-88-61, 43-29-29</p>
-        <p><a href="https://htc-cs.ru/">htc-cs.ru</a></p>
-      </div>
     </div>
-  </footer>
 
-  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle" hidden>
-    <div class="modal-content">
-      <button class="close-button" id="closeModalBtn" type="button" aria-label="Закрыть окно входа">×</button>
-      <h2 id="loginModalTitle">Вход</h2>
-      <form id="loginForm">
-        <label class="visually-hidden" for="login-field">Логин или email</label>
-        <input id="login-field" type="text" placeholder="Логин или email" autocomplete="username" required>
-        <label class="visually-hidden" for="password-field">Пароль</label>
-        <input id="password-field" type="password" placeholder="Пароль" autocomplete="current-password" required>
-        <div class="remember-me">
-          <input type="checkbox" id="remember" class="custom-checkbox">
-          <label for="remember">Запомнить меня</label>
-        </div>
-        <button type="submit" class="login-button modal-submit">Войти</button>
-        <p class="form-message" id="loginMessage" role="status" hidden></p>
-      </form>
-    </div>
-  </div>
-  <script>
-'use strict';
+    <script>
+        const modal = document.getElementById('loginModal');
+        const openBtn = document.getElementById('openModalBtn');
+        const closeBtn = document.getElementById('closeModalBtn');
 
-const modal = document.getElementById('loginModal');
-const openButton = document.getElementById('openModalBtn');
-const closeButton = document.getElementById('closeModalBtn');
-const loginForm = document.getElementById('loginForm');
-const loginMessage = document.getElementById('loginMessage');
-let returnFocusTo = null;
+        openBtn.onclick = function() {
+            modal.style.display = 'flex';
+        }
 
-function openModal() {
-  returnFocusTo = document.activeElement;
-  modal.hidden = false;
-  document.body.style.overflow = 'hidden';
-  document.getElementById('login-field').focus();
-}
-function closeModal() {
-  modal.hidden = true;
-  document.body.style.overflow = '';
-  if (returnFocusTo) returnFocusTo.focus();
-}
-openButton.addEventListener('click', openModal);
-closeButton.addEventListener('click', closeModal);
-modal.addEventListener('click', (event) => {
-  if (event.target === modal) closeModal();
-});
-document.addEventListener('keydown', (event) => {
-  if (modal.hidden) return;
-  if (event.key === 'Escape') closeModal();
-  if (event.key === 'Tab') {
-    const focusable = Array.from(modal.querySelectorAll('button, input:not([disabled])'));
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  }
-});
-loginForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  loginMessage.textContent = 'Демонстрационная форма: авторизация на статическом сайте не подключена.';
-  loginMessage.hidden = false;
-});
+        closeBtn.onclick = function() {
+            modal.style.display = 'none';
+        }
 
-const searchForm = document.querySelector('.search-form');
-const searchInput = document.getElementById('site-search');
-const feedback = document.getElementById('searchFeedback');
-const cards = Array.from(document.querySelectorAll('.searchable-item'));
-function searchCards() {
-  const value = searchInput.value.trim().toLocaleLowerCase('ru');
-  let count = 0;
-  cards.forEach((card) => {
-    const found = card.textContent.toLocaleLowerCase('ru').includes(value);
-    card.hidden = !found;
-    if (found) count++;
-  });
-  feedback.hidden = !value;
-  feedback.textContent = count ? `Найдено: ${count}` : 'Ничего не найдено.';
-}
-searchForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  searchCards();
-});
-searchInput.addEventListener('input', searchCards);
-
-  </script>
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
 </body>
 </html>
